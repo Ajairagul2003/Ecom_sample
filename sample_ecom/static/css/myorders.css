@@ -1,0 +1,68 @@
+/* ============================
+   MY ORDERS — Premium Table UI
+============================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #222;
+}
+
+/* Table Styling */
+.orders-table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 14px 18px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.orders-table th {
+    background: #222;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.6px;
+}
+
+.orders-table tr:hover {
+    background: #f7f7f7;
+}
+
+/* Links */
+.orders-table a {
+    text-decoration: none;
+    color: #1565c0;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.orders-table a:hover {
+    text-decoration: underline;
+    color: #0d47a1;
+}
+
+/* Empty message */
+.empty-text {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 50px;
+    color: #333;
+}

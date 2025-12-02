@@ -1,0 +1,101 @@
+@import url('base.css');
+
+/* =====================================
+   CART PAGE — PREMIUM CARD UI THEME
+   ===================================== */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Page Title */
+.title {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #0e3c32;
+}
+
+/* Main Cart Card */
+.cart-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.06),
+        0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* Table Design */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.cart-table th {
+    background: #0d5446;
+    color: white;
+    padding: 14px 10px;
+    font-size: 18px;
+}
+
+.cart-table td {
+    padding: 16px 10px;
+    border-bottom: 1px solid #dce3e0;
+    font-size: 16px;
+}
+
+/* Remove Button */
+.remove-btn {
+    background: #ff5757;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.25s ease;
+}
+
+.remove-btn:hover {
+    background: #d64545;
+}
+
+/* Total Price */
+.total {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0c4a3d;
+    margin-bottom: 20px;
+}
+
+/* Checkout Button */
+.checkout-btn {
+    background: #0d5446;
+    color: white;
+    padding: 12px 28px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.checkout-btn:hover {
+    background: #0a3e32;
+    transform: translateY(-3px);
+}
+
+/* Empty Cart */
+.empty {
+    font-size: 20px;
+    color: #444;
+    margin-top: 60px;
+}

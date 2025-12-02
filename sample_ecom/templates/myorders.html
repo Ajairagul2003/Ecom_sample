@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Orders</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{% static 'css/myorders.css' %}">
+</head>
+<body>
+
+<h1>My Orders</h1>
+
+{% if orders %}
+    <table class="orders-table">
+      <tr>
+        <th>Order ID</th>
+        <th>Date</th>
+        <th>Total</th>
+        <th>Payment</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+
+      {% for order in orders %}
+      <tr>
+        <td>#{{ order.id }}</td>
+        <td>{{ order.created_at|date:"Y-m-d H:i" }}</td>
+        <td>₹{{ order.total_amount }}</td>
+        <td>{{ order.get_payment_method_display }}</td>
+        <td>{{ order.payment_status }}</td>
+        <td><a href="{% url 'order_detail' order.id %}">View Details</a></td>
+      </tr>
+      {% endfor %}
+    </table>
+{% else %}
+    <p class="empty-text">You haven't placed any orders yet.</p>
+{% endif %}
+
+</body>
+</html>

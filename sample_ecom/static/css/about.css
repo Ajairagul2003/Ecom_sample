@@ -1,0 +1,61 @@
+@import url('base.css');
+
+/* ================================
+   ABOUT PAGE — PREMIUM CARD UI
+   ================================ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+}
+
+/* Header */
+header {
+    background: #283593;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 0;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Content Card */
+.container {
+    max-width: 820px;
+    margin: 70px auto;
+    background: #ffffff;
+
+    border-radius: 20px;
+    padding: 40px;
+
+    /* Premium soft shadow */
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.06),
+        0 4px 10px rgba(0, 0, 0, 0.04);
+
+    text-align: center;
+}
+
+/* Paragraphs */
+.container p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+/* Highlight Text */
+.highlight {
+    color: #283593;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        margin: 40px 18px;
+        padding: 26px;
+    }
+}

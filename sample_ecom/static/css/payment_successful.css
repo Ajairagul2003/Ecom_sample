@@ -1,0 +1,76 @@
+@import url('base.css');
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #c9ffe5, #a0eacb, #6fd8b4);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    max-width: 600px;
+    margin: 90px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.icon {
+    font-size: 70px;
+    color: #2ecc71;
+    animation: pop 0.7s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); }
+    70% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    margin: 25px 0 10px;
+    color: #1f1f1f;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: linear-gradient(135deg, #28a745, #2ecc71);
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+}

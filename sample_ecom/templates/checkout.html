@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="{% static 'css/checkout.css' %}">
+</head>
+
+<body>
+
+    <div class="checkout-card">
+        <h1>Checkout</h1>
+
+        <h3 class="total">Total: ₹{{ total }}</h3>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <label class="label-title">Select Payment Method:</label>
+
+            <div class="options">
+                <label class="option">
+                    <input type="radio" name="payment_method" value="COD" checked>
+                    Cash on Delivery
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="payment_method" value="PAID">
+                    Dummy Payment
+                </label>
+            </div>
+
+            <button type="submit" class="place-btn">Place Order</button>
+        </form>
+
+        <a href="{% url 'cart' %}" class="back-link">← Back to Cart</a>
+    </div>
+
+</body>
+</html>

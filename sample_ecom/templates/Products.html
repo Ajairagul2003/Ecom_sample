@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
+</head>
+
+<body>
+
+    <h1>Available Products</h1>
+
+    <div class="products-container">
+        {% for product in products %}
+            <div class="product-card">
+                
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+                {% endif %}
+
+                <div class="product-content">
+                    <h3>{{ product.name }}</h3>
+                    <p>{{ product.description }}</p>
+                    <div class="product-price">₹{{ product.price }}</div>
+
+                    <a class="btn" href="{% url 'add_to_cart' product.id %}">Add to Cart</a>
+                </div>
+
+            </div>
+        {% empty %}
+            <p>No products available.</p>
+        {% endfor %}
+    </div>
+
+    <a class="view-cart" href="{% url 'cart' %}">View Cart</a>
+
+</body>
+</html>

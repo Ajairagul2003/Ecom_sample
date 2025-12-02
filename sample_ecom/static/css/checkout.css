@@ -1,0 +1,99 @@
+@import url('base.css');
+
+/* ================================
+   CHECKOUT PAGE — Premium Card UI
+   ================================ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Main Card */
+.checkout-card {
+    width: 420px;
+    background: white;
+    padding: 34px;
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.06),
+        0 4px 10px rgba(0,0,0,0.04);
+
+    text-align: center;
+}
+
+.checkout-card h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #0e3c32;
+}
+
+.total {
+    font-size: 22px;
+    color: #0c4a3d;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+.label-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #333;
+    display: block;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+/* Radio Options */
+.options {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+/* Buttons */
+.place-btn {
+    width: 100%;
+    background: #0d5446;
+    color: white;
+    padding: 12px 0;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    margin-top: 10px;
+}
+
+.place-btn:hover {
+    background: #0a3e32;
+    transform: translateY(-3px);
+}
+
+/* Back link */
+.back-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: #0d5446;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
